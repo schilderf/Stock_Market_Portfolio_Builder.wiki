@@ -6,4 +6,4 @@ You can have multiple of these starting pages at the same time. They are structu
 
 More guides about functionality will follow in the "Features" section.
 
-I hope you have fun with this little app 😊
+I hope you have fun with this little app. Enjoy! 😊
