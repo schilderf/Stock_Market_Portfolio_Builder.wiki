@@ -1,4 +1,4 @@
-# Watchlists
+# Managing watchlists
 Another big feature is the structuring of your work in multiple watchlists. For this you have the action panel at the top of the main page. Here you can change your watchlist, create a new one# , delete your current one or add new markets/stocks to your watchlist.
 
 It is also advised to **disable the checkbox in the upper right corner**, while creating new watchlists. This will temporarily disable all charting, to massively improve performance.
