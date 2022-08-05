@@ -4,6 +4,8 @@ This app is designed to function with prefiltered stock market database! In this
 
 You can have multiple of these starting pages at the same time. They are structured as so called watchlists. You can add or remove stocks to your watchlists and save them to your preference!
 
-More guides about functionality will follow in the "Features" section.
+More guides about functionality will follow in the following sections.
+
+Please also read the **disclaimer page** before continuing.
 
 I hope you have fun with this little app. Enjoy! 😊
