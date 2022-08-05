@@ -1,5 +1,5 @@
 # Prequsites
- - Some form of a mySql installation or a docker installation.
+ - Some form of a mySQL installation or a docker installation.
  - python installed
 
 
